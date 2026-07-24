@@ -1,0 +1,53 @@
+{
+  "name": "MeshChat AltStore Source",
+  "subtitle": "MeshChat für AltStore Classic",
+  "description": "Eine private AltStore Source für MeshChat.",
+  "iconURL": "https://maxipils.github.io/MechChat_AltStore/icon.png",
+  "website": "https://maxipils.github.io/MechChat_AltStore/",
+  "tintColor": "#2F80FF",
+  "featuredApps": [
+    "at.maximilian.meshchat.altstore"
+  ],
+  "apps": [
+    {
+      "name": "MeshChat",
+      "bundleIdentifier": "at.maximilian.meshchat.altstore",
+      "developerName": "Maximilian",
+      "subtitle": "Direkte Chats über deinen eigenen Supabase-Server.",
+      "localizedDescription": "MeshChat ist eine einfache Chat-App für iPhone und iPad. Finde andere Personen über ihren eindeutigen Nutzernamen, verwalte getrennte Chats und verbinde die App mit deinem eigenen Supabase-Projekt.",
+      "iconURL": "https://maxipils.github.io/MechChat_AltStore/icon.png",
+      "tintColor": "#2F80FF",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://maxipils.github.io/MechChat_AltStore/screenshots/01-home.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://maxipils.github.io/MechChat_AltStore/screenshots/02-register.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "1",
+          "date": "2026-07-24",
+          "localizedDescription": "AltStore-Release von MeshChat 2.3.",
+          "downloadURL": "https://maxipils.github.io/MechChat_AltStore/downloads/MeshChat-2.3.ipa",
+          "size": 7912067,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}

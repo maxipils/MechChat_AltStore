@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeshChat – AltStore Source</title>
+  <style>
+    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { max-width: 760px; margin: 0 auto; padding: 48px 24px; line-height: 1.5; }
+    header { display: flex; align-items: center; gap: 20px; }
+    .icon { width: 112px; height: 112px; border-radius: 24px; }
+    .button { display: inline-block; margin: 24px 0; padding: 12px 18px; border-radius: 12px;
+      background: #2f80ff; color: white; text-decoration: none; font-weight: 600; }
+    .screenshots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .screenshots img { width: 100%; border-radius: 24px; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="icon" src="icon.png" alt="MeshChat App-Icon">
+    <div>
+      <h1>MeshChat</h1>
+      <p>AltStore Source für MeshChat 2.3</p>
+    </div>
+  </header>
+  <a class="button" href="apps.json">AltStore-Source öffnen</a>
+  <p>Source-URL: <code id="source-url"></code></p>
+  <div class="screenshots">
+    <img src="screenshots/01-home.png" alt="MeshChat Anmeldeansicht">
+    <img src="screenshots/02-register.png" alt="MeshChat Registrierungsansicht">
+  </div>
+  <script>
+    document.getElementById("source-url").textContent =
+      new URL("apps.json", window.location.href).href;
+  </script>
+</body>
+</html>
